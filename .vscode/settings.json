@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acee solution</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero{
+            background-image: url();
+            background-size:cover;
+            background-position:center;
+            
+        }
+    </style>
+    
+</head>
+<body>
+    <header>
+        <h1>Welcome To NVidia</h1>
+        <nav>
+            <ul>
+            <a href="#home">HOME</a>
+            <a href="#services">SERVICES</a>
+            <a href="#About">ABOUT</a>
+            <a href="#Contact">CONTACT</a>
+
+            </ul>
+
+        </nav>
+    </header>
+    <section class="Hero" id="home">
+        <h2>High-performance computing</h2>
+        <p>Artificial Intelligence </p>
+        <a href="#Graphics">Cuda cores</a>
+        <section>
+            <section class="section" id="graphics">
+                <h2>Our Graphics</h2>
+
+            </section>
+        </section>
+
+
+
+
+    </section>
+
+    
+</body>
+</html>
