@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* App-level tweaks for full-height layouts */
+html, body, #root {
+	height: 100%;
+}
